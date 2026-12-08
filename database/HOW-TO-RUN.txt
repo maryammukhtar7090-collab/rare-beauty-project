@@ -1,0 +1,47 @@
+RARE BEAUTY STORE - DATABASE PROJECT
+====================================
+
+Files
+-----
+database/rare_beauty_db.sql       11 tables (same as the class ERD) + sample data
+database/rare_beauty_queries.sql  17 result queries for the presentation
+api/                              PHP files that connect the website to MySQL
+script.js                         website JavaScript (now talks to the api folder)
+
+
+1. Create the database (MySQL Workbench)
+----------------------------------------
+1. Start MySQL (XAMPP Control Panel > MySQL > Start).
+2. Open MySQL Workbench and connect to localhost (user: root).
+3. File > Open SQL Script > database/rare_beauty_db.sql
+4. Click the lightning icon (Execute). The last result shows the row count of every table.
+5. ERD: Database > Reverse Engineer > choose rare_beauty_db > Next ... Finish.
+   Workbench draws the 11 tables and their relationships, the same as the class ERD.
+
+2. Show the results in class
+----------------------------
+Open database/rare_beauty_queries.sql, click inside one query and press Ctrl + Enter.
+Part A shows every table, Part B (Q1 to Q17) shows the joined results.
+
+3. Run the website with the database
+------------------------------------
+1. Start Apache and MySQL in XAMPP.
+2. Copy the whole project folder into C:\xampp\htdocs and rename it to rare-beauty
+   (a folder name without spaces is easier to type in the address bar).
+3. Open http://localhost/rare-beauty/ in the browser.
+   - Product names, prices and SOLD OUT come from the products table.
+   - Account icon: create an account or sign in (users table).
+   - Add to bag saves cart + cart_items.
+   - Checkout saves addresses, orders, order_items, payments, shipments
+     and lowers products.stock_quantity, all in one transaction.
+   - Account icon again: My Orders shows order, payment and shipment status.
+4. Demo account: ali@example.com / password123
+   (every sample user has the password password123)
+
+If your MySQL has a password, open api/config.php and change DB_PASS.
+
+Opened as a normal file (double click index.html) the site still works,
+but the bag stays in the browser and checkout asks for XAMPP.
+
+Newsletter "Join Us" is checked in the browser only: the class ERD has no
+newsletter table, so nothing extra was added to the database.

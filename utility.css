@@ -1,0 +1,174 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto","sans-serif";
+}
+.all-in-one{
+    padding-top: 100px;
+    padding-bottom: 100px;
+       background-color: #fdfbf8;
+}
+.browser-heading{
+    color: #6f0936;
+    font-size: 1.875rem;
+    line-height: 2.125rem;
+    margin-top: 1.25rem;
+    margin-bottom: 1.625rem;
+    font-weight: 400;
+   
+    /* font-family: "Cormorant Garamond", serif; */
+    font-family: "Inter", sans-serif;
+   
+}
+.categories{
+      color: #6f0936;
+    font-family: "Inter", sans-serif;
+    font-size: .875rem;
+    letter-spacing: .1875rem;
+    line-height: 1.42;
+    font-weight: 500;
+  
+    text-transform: uppercase;
+}
+.all-in-one{
+ padding-left: 100px;
+   padding-right: 100px;
+
+}
+.min{
+    padding-left: 0;
+        display: grid;
+        gap: 2;
+        padding-top: 45px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.over-all{
+    display: flex;
+    list-style: none;
+    gap: 9px;
+        padding-top: 8px;
+        
+}
+.all-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  
+}
+.align{
+        border: 1px solid #6f0936;
+    color: #6f0936;
+    font-size: 11px;
+    font-family: "Inter", sans-serif;
+    /* padding: 8px; */
+}
+.align:active{
+    background-color: #6f0936;
+    font-size: 11px;
+    color: #fdfbf8;
+    cursor: pointer;
+}
+
+
+
+
+.nul{
+     text-decoration: none;
+    color: #6f0936;
+    font-size: 11px;
+    display: block;
+  padding: 8px;
+    font-family: "Inter", sans-serif;
+
+}
+.nul:hover{
+    color: #fdfbf8;
+    transition: 0.4s;
+    /* background-color: #6f0936; */
+}
+.align:hover{
+    background-color: #6f0936;
+    color: #fdfbf8;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.nul:active{
+    background-color: #6f0936;
+    color: #fdfbf8;
+    transition: 0.4s;
+    cursor: pointer;
+}
+.mirg{
+    background-color: transparent;
+     color: #6f0936;
+     border: none;
+     font-size: 1rem;
+     border-bottom: 1px solid #6f0936;
+     padding-right: 10px;
+}
+.mirg i{
+        padding-left: 6rem;
+}
+.btn-part{
+    display: flex;
+    gap: 25px;
+}
+.net-img{
+        width: 315px;
+    height: 430px;
+}
+.browny-name{
+       width: 315px;
+}
+.dollar-bag{
+         width: 315px;
+}
+.cheer-text{
+        top: 397px;
+}
+/* //////////////////// hover page ////////////////////////// */
+.all-product{
+  background-color: #fdf6f0;
+  /* display: none; */
+  /* position: absolute; */
+  height: 80vh;
+  padding-top: 120px;
+  padding-bottom: 140px;
+    opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  /* menu ab page ke upar overlay hai, is liye jagah nahi leta */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9998;
+}
+/* hero ab header ke bilkul neeche se shuru hota hai */
+.hero-section{
+  margin-top: 73px;
+}
+.shop:hover .all-product{
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.hover-all{
+    height: 205px;
+    width: 205px;
+    /* border-radius: 50%; */
+}
+.hover-text{
+    font-size: 21px;
+    color: #6f0936;
+    text-align: center;
+}
+.parent-hover{
+   display: flex;
+    gap: 59px;
+    padding-left: 64px;
+    flex-direction: row;
+
+}
